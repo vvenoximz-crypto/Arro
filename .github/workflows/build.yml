@@ -14,7 +14,7 @@ jobs:
           java-version: 21
       - run: |
           mkdir www
-          cp arrow-escape.html www/index.html
+          cp .github/workflows/arrow-escape.html www/index.html
           npm init -y
           npm i @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
           npx cap init "Arrow Escape" com.example.arrowescape --web-dir www
